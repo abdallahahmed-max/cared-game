@@ -1,0 +1,18 @@
+/* قطعة الدومينو: نصفان بنقاط مرسومة بـ CSS فقط (حادة على كل الشاشات) */
+.dt{display:inline-flex;direction:ltr;width:88px;height:46px;background:#fdfaf1;border:2px solid #222;border-radius:8px;margin:3px;vertical-align:top;transition:transform .15s;flex:none}
+.dt.v{flex-direction:column;width:46px;height:88px}
+.dt .half{flex:1;display:grid;place-items:center}
+.dt .bar{width:2px;background:#222;margin:5px 0}.dt.v .bar{width:auto;height:2px;margin:0 5px}
+.pips{display:grid;grid-template:repeat(3,1fr)/repeat(3,1fr);width:28px;height:28px}
+.pips i{border-radius:50%;margin:2px}.pips i.on{background:#111}
+.dt.back{background:repeating-linear-gradient(45deg,#8a2433 0 6px,#651623 6px 12px);border-color:var(--cream)}
+.dt.back .half,.dt.back .bar{display:none}
+.dt.ok{cursor:pointer;outline:3px solid var(--gold)}.dt.ok:hover{transform:translateY(-6px)}
+.dt.no{opacity:.5}
+#chain{overflow-x:auto;direction:ltr;min-height:112px}
+#chain .inner{display:flex;align-items:center;width:max-content;margin:0 auto;min-height:92px}
+#opp,#hand{min-height:56px}
+#streak{color:var(--gold);font-weight:700}
+.sides button{min-width:130px}
+.rules{text-align:right;line-height:1.75;max-height:60vh;overflow:auto;font-size:.92rem}
+@media(max-width:520px){.dt{width:64px;height:34px}.dt.v{width:34px;height:64px}.pips{width:20px;height:20px}.pips i{margin:1px}}
